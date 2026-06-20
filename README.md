@@ -1,4 +1,4 @@
-# Fashion Hub — Frontend
+# Aurella — Frontend
 
 Next.js starter for an open-source fashion storefront. This repo is **just the scaffold** —
 no product features are built yet. See [open issues](../../issues) for what to build.
