@@ -4,8 +4,8 @@ Next.js starter for an open-source fashion storefront. This repo is **just the s
 no product features are built yet. See [open issues](../../issues) for what to build.
 
 Pairs with:
-- [fashion-hub-backend](../fashion-hub-backend) — API
-- [fashion-hub-contracts](../fashion-hub-contracts) — Stellar smart contract
+- [Aurella-backend](../Aurella-backend) — API
+- [Aurella-contracts](../Aurella-contracts) — Stellar smart contract
 
 ## Stack
 
